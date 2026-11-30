@@ -7,6 +7,7 @@
  */
 
 :root {
+  --site-font-reading: 1rem;
   --site-font-label: .75rem;
   --site-font-meta: .875rem;
   --site-primary: #254fb3;
@@ -45,6 +46,16 @@
   --hb-font-leading-body: 1.7;
 }
 
+/* Grow the reading scale on wide desktops without scaling rem-based headings or grids. */
+@media (min-width: 1600px) {
+  :root {
+    --site-wide-type-step: clamp(0rem, calc((100vw - 1600px) / 480), calc(1rem / 9));
+    --site-font-reading: calc(1rem + var(--site-wide-type-step));
+    --site-font-meta: calc(.875rem + var(--site-wide-type-step) * .625);
+    --site-font-label: calc(.75rem + var(--site-wide-type-step) * .75);
+  }
+}
+
 .dark {
   --site-primary: #a8c8ff;
   --site-primary-hover: #d0e1ff;
@@ -74,6 +85,7 @@ html.dark { color-scheme: dark; }
 body {
   background: var(--site-background);
   color: var(--site-text);
+  font-size: var(--site-font-reading);
   font-weight: 400;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -201,6 +213,7 @@ body {
   letter-spacing: -.055em;
 }
 .legacy-bio { max-width: 68ch; }
+.legacy-bio p { font-size: var(--site-font-reading); }
 .legacy-home .legacy-bio a { text-decoration: underline; text-underline-offset: .16em; }
 
 #about .avatar {
@@ -441,6 +454,10 @@ body {
 .legacy-bio,
 .legacy-section-content,
 .legacy-single { line-height: 1.72; }
+
+.legacy-section-content,
+.legacy-single,
+.pub-list-item { font-size: var(--site-font-reading); }
 
 .experience-row { grid-template-columns: 50px minmax(0, 1fr); margin: 0; }
 .experience-list.is-single .experience-row { grid-template-columns: minmax(0, 1fr); }
@@ -1303,7 +1320,8 @@ body {
 .event-clock { display: block; font-variant-numeric: tabular-nums; }
 .event-format { grid-column: 1/-1; }
 .event-facts a { color: var(--site-primary); text-decoration: underline; text-underline-offset: .18em; }
-.event-description { max-width: 72ch; }
+.event-description { max-width: 72ch; font-size: 1rem; }
+.event-description :is(p, li) { font-size: var(--site-font-reading); }
 .event-description > :first-child { margin-top: 0; }
 .event-description > :last-child { margin-bottom: 0; }
 .event-page .event-index-row ul { gap: 0; margin: 0; padding: 0; list-style: none; }
@@ -1427,7 +1445,7 @@ body {
 .publication-abstract p {
   margin: 0;
   color: var(--site-text);
-  font-size: 1rem;
+  font-size: var(--site-font-reading);
   max-width: 70ch;
   line-height: 1.75;
 }
@@ -1818,7 +1836,7 @@ body {
 
 .course-content {
   color: var(--site-text);
-  font-size: 1rem;
+  font-size: var(--site-font-reading);
   line-height: 1.65;
 }
 
@@ -1900,7 +1918,7 @@ body {
 .service-page-lead {
   margin: 1rem 0 1.45rem;
   color: var(--site-muted);
-  font-size: 1rem;
+  font-size: var(--site-font-reading);
 }
 
 .service-page-home {
