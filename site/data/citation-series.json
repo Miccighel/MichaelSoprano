@@ -185,6 +185,13 @@
           "citations": 785,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 786,
+          "checked_at": "2026-11-30T12:05:37Z",
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
         }
       ]
     },
@@ -777,6 +784,11 @@
         {
           "date": "2026-11-30",
           "citations": 21
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 21,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -891,6 +903,11 @@
         {
           "date": "2026-11-30",
           "citations": 0
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 0,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -984,6 +1001,11 @@
         {
           "date": "2026-11-30",
           "citations": 1
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 1,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -1082,6 +1104,11 @@
         {
           "date": "2026-11-30",
           "citations": 0
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 0,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -1175,6 +1202,11 @@
         {
           "date": "2026-11-30",
           "citations": 14
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 14,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -1293,6 +1325,11 @@
         {
           "date": "2026-11-30",
           "citations": 1
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 1,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -1391,6 +1428,11 @@
         {
           "date": "2026-11-30",
           "citations": 3
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 3,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -1513,6 +1555,11 @@
         {
           "date": "2026-11-30",
           "citations": 96
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 96,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -1635,6 +1682,11 @@
         {
           "date": "2026-11-30",
           "citations": 45
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 45,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -1749,11 +1801,17 @@
         {
           "date": "2026-11-30",
           "citations": 108
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 109,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
-        "checked_on": "2026-11-26",
-        "total": 108,
+        "checked_on": "2026-11-30",
+        "total": 109,
+        "checked_at": "2026-11-30T12:05:37Z",
         "years": [
           {
             "year": 2023,
@@ -1769,7 +1827,7 @@
           },
           {
             "year": 2026,
-            "citations": 41
+            "citations": 42
           }
         ]
       },
@@ -1859,6 +1917,11 @@
         {
           "date": "2026-11-30",
           "citations": 16
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 16,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -1973,6 +2036,11 @@
         {
           "date": "2026-11-30",
           "citations": 56
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 56,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -2079,6 +2147,11 @@
         {
           "date": "2026-11-30",
           "citations": 1
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 1,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -2177,6 +2250,11 @@
         {
           "date": "2026-11-30",
           "citations": 5
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 5,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -2299,6 +2377,11 @@
         {
           "date": "2026-11-30",
           "citations": 0
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 0,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -2392,6 +2475,11 @@
         {
           "date": "2026-11-30",
           "citations": 14
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 14,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -2502,6 +2590,11 @@
         {
           "date": "2026-11-30",
           "citations": 5
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 5,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -2624,6 +2717,11 @@
         {
           "date": "2026-11-30",
           "citations": 11
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 11,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -2730,6 +2828,11 @@
         {
           "date": "2026-11-30",
           "citations": 2
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 2,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -2828,6 +2931,11 @@
         {
           "date": "2026-11-30",
           "citations": 1
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 1,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -2926,6 +3034,11 @@
         {
           "date": "2026-11-30",
           "citations": 4
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 4,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -3028,6 +3141,11 @@
         {
           "date": "2026-11-30",
           "citations": 3
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 3,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -3154,6 +3272,11 @@
         {
           "date": "2026-11-30",
           "citations": 15
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 15,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -3264,6 +3387,11 @@
         {
           "date": "2026-11-30",
           "citations": 0
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 0,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -3357,6 +3485,11 @@
         {
           "date": "2026-11-30",
           "citations": 1
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 1,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -3455,6 +3588,11 @@
         {
           "date": "2026-11-30",
           "citations": 80
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 80,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -3557,6 +3695,11 @@
         {
           "date": "2026-11-30",
           "citations": 10
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 10,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -3667,6 +3810,11 @@
         {
           "date": "2026-11-30",
           "citations": 3
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 3,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -3765,6 +3913,11 @@
         {
           "date": "2026-11-30",
           "citations": 0
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 0,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -3858,6 +4011,11 @@
         {
           "date": "2026-11-30",
           "citations": 2
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 2,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -3956,6 +4114,11 @@
         {
           "date": "2026-11-30",
           "citations": 8
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 8,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -4078,6 +4241,11 @@
         {
           "date": "2026-11-30",
           "citations": 0
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 0,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -4171,6 +4339,11 @@
         {
           "date": "2026-11-30",
           "citations": 69
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 69,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -4293,6 +4466,11 @@
         {
           "date": "2026-11-30",
           "citations": 63
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 63,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -4407,6 +4585,11 @@
         {
           "date": "2026-11-30",
           "citations": 1
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 1,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -4505,6 +4688,11 @@
         {
           "date": "2026-11-30",
           "citations": 102
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 102,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -4623,6 +4811,11 @@
         {
           "date": "2026-11-30",
           "citations": 6
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 6,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
@@ -4729,6 +4922,11 @@
         {
           "date": "2026-11-30",
           "citations": 18
+        },
+        {
+          "date": "2026-11-30",
+          "citations": 18,
+          "checked_at": "2026-11-30T12:05:37Z"
         }
       ],
       "annual": {
