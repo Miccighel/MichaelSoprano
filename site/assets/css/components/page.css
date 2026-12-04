@@ -81,13 +81,13 @@
   display: block;
 }
 
-/* For ToC shortcode, Spoiler shortcode, and direct HTML Details snippets. */
+/* Use the site's accent for disclosures, with the theme palette as a fallback. */
 details > summary {
   @apply cursor-pointer font-semibold;
 
-  color: var(--color-primary-700);
+  color: var(--site-primary, var(--color-primary-700));
 }
 
-.dark details > summary {
-  color: var(--color-primary-300);
+:where(.dark) details > summary {
+  color: var(--site-primary, var(--color-primary-300));
 }

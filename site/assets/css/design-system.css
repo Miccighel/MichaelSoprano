@@ -95,6 +95,12 @@ body {
   background: color-mix(in srgb, var(--site-primary) 24%, transparent);
 }
 
+.prose {
+  --tw-prose-links: var(--site-primary);
+  --tw-prose-invert-links: var(--site-primary);
+}
+.prose a:is(:hover, :focus-visible) { color: var(--site-primary-hover); }
+
 :where(a, button, input, select, textarea, summary):focus-visible {
   outline: 2px solid var(--site-primary);
   outline-offset: 3px;
@@ -332,44 +338,67 @@ body {
 .legacy-section-grid > .section-heading,
 .legacy-section-grid > .legacy-section-content { padding: 0; }
 
+.bibliometrics-block { container: metrics / inline-size; font-size: var(--site-font-meta); }
 .bibliometrics-table-wrap { border-block: 1px solid var(--site-border); }
 .bibliometrics-table { width: 100%; margin: 0; border-collapse: collapse; table-layout: fixed; }
 .bibliometrics-table :is(th, td) { border: 0; padding: .85rem .5rem; text-align: right; }
 .bibliometrics-table :is(th, td):last-child { padding-right: 0; }
 .bibliometrics-table th:first-child { width: 33%; padding-left: 0; text-align: left; }
-.bibliometrics-table thead th {
-  color: var(--site-annotation); font: 500 var(--site-font-label)/1.45 var(--hb-font-code);
-}
+.bibliometrics-table thead th { color: var(--site-annotation); font: 500 var(--site-font-label)/1.45 var(--hb-font-code); }
 .bibliometrics-table tr + tr, .bibliometrics-table tbody { border-top: 1px solid var(--site-border); }
-.bibliometrics-table tbody th, .bibliometrics-card h3 { font: 400 clamp(1.08rem, 1.6vw, 1.35rem)/1.25 var(--site-display); }
-.bibliometrics-table td, .bibliometrics-card dd { font: 500 1rem/1.5 var(--hb-font-code); font-variant-numeric: tabular-nums; }
+.bibliometrics-table tbody th, .bibliometrics-card h3, .citation-history-label {
+  font: 400 clamp(1.08rem, 1.6vw, 1.35rem)/1.25 var(--site-display);
+}
+.bibliometrics-table td, .bibliometrics-card dd,
+.citation-history-net strong, .citation-history-total span, .citation-change-count, .citation-change-delta {
+  font: 500 1rem/1.5 var(--hb-font-code);
+  font-variant-numeric: tabular-nums;
+}
 .bibliometrics-block .metric-unavailable { color: var(--site-muted); }
 .bibliometrics-cards { display: none; }
-.bibliometrics-updated { grid-area: 1 / 3; justify-self: end; display: flex; align-items: center; min-height: 44px; margin: 0; color: var(--site-muted); font-size: var(--site-font-meta); }
-
-.bibliometrics-block { container: metrics / inline-size; }
-.citation-actions { display: grid; grid-template-columns: max-content minmax(0, 1fr) max-content; align-items: start; gap: 0 1.5rem; margin-top: .4rem; }
-.citation-explore-link { grid-area: 1 / 1; }
-.citation-history { grid-area: 1 / 2 / 2 / -1; min-width: 0; }
-.citation-actions .citation-explore-link, .citation-history > summary {
-  display: flex; align-items: center; gap: .45rem; width: fit-content;
-  min-height: 44px; cursor: pointer; list-style: none;
-  color: var(--site-primary); font-size: var(--site-font-meta); text-decoration: none;
+.bibliometrics-block :is(.bibliometrics-table th a, .bibliometrics-card h3 a, .citation-explore-link, .citation-change-title) {
+  text-decoration: none; text-underline-offset: .2em;
+}
+.bibliometrics-block :is(.bibliometrics-table th a, .bibliometrics-card h3 a, .citation-change-title):is(:hover, :focus-visible),
+.citation-explore-link:is(:hover, :focus-visible) > span { text-decoration: underline; text-underline-offset: .2em; }
+.citation-actions { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1.25rem; margin-top: .25rem; }
+.bibliometrics-updated { margin: 0; color: var(--site-muted); }
+.citation-actions .citation-explore-link {
+  display: inline-flex; align-items: center; gap: .45rem; min-height: 44px;
+  color: var(--site-primary);
 }
 .citation-actions .citation-explore-link:hover { text-decoration: none; }
-.citation-actions :is(.citation-explore-link, summary) > span { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.citation-actions :is(.citation-explore-link, summary):is(:hover, :focus-visible) > span { text-decoration-thickness: 2px; }
+.citation-history { border-bottom: 1px solid var(--site-border); }
+.citation-history > summary {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center;
+  min-height: 48px; gap: .65rem; padding: .5rem 0; list-style: none; cursor: pointer;
+  color: var(--site-primary); line-height: 1.35;
+}
+.citation-history > summary:is(:hover, :focus-visible) .citation-history-label { text-decoration: underline; text-underline-offset: .2em; }
 .citation-history > summary::-webkit-details-marker { display: none; }
 .citation-action-arrow { font-size: var(--site-font-label); transition: transform .15s; }
 .citation-history[open] > summary .citation-action-arrow { transform: rotate(180deg); }
-.citation-history-period { padding: .5rem 0 .85rem; }
-.citation-history-period h3 { margin: 0 0 .4rem; color: var(--site-annotation); font: 500 var(--site-font-meta)/1.5 var(--hb-font-code); }
-.citation-history-total { margin: 0 0 .6rem; font-size: var(--site-font-meta); }
+.citation-history-net, .citation-history-total span, .citation-change-count, .citation-change-delta { white-space: nowrap; }
+.citation-history-net strong, .citation-change-delta { font-weight: 700; }
+.citation-history-period { padding-bottom: .35rem; }
+.citation-history-context {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: .2rem 1rem;
+  padding: .2rem 0 .65rem; color: var(--site-muted);
+}
+.citation-history-context p { margin: 0; }
+.citation-history-dates { display: inline-block; white-space: nowrap; font: 500 var(--site-font-label)/1.45 var(--hb-font-code); }
+.citation-history-dates > span { margin-inline: .25em; }
 .citation-change-list { list-style: none; margin: 0; padding: 0; }
-.citation-change-list li { display: flex; align-items: baseline; flex-wrap: wrap; gap: .4rem 1rem; padding: .65rem 0; border-top: 1px solid var(--site-border); font-size: var(--site-font-meta); }
-.citation-change-list li > a { flex: 1 1 22rem; }
-.citation-change-count { color: var(--site-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
-.citation-change-count strong { color: var(--site-primary); }
+.citation-change-list li {
+  display: grid; grid-template-columns: minmax(0, 1fr) max-content minmax(4ch, max-content);
+  align-items: baseline; gap: .1rem 1rem; padding: .55rem 0;
+  border-top: 1px solid var(--site-border); line-height: 1.45;
+}
+.citation-change-title { overflow-wrap: anywhere; font: 400 var(--site-font-reading)/1.4 var(--site-display); }
+.citation-change-count { color: var(--site-muted); }
+.citation-change-delta { color: var(--site-primary); text-align: right; }
+.citation-history-note { border-top: 1px solid var(--site-border); padding: .6rem 0; margin: 0; }
+.citation-history-note :is(p, ul) { margin: 0; }
 
 .citation-explorer.legacy-container { max-width: 1160px; padding-block: clamp(1.5rem, 4vw, 3rem) 3rem; }
 .citation-explorer-header h1 { margin: 0; font: 400 clamp(2.3rem, 5vw, 3.75rem)/1.08 var(--site-display); letter-spacing: -.04em; }
@@ -379,7 +408,7 @@ body {
 .citation-chart-links { display: flex; flex-wrap: wrap; gap: 0 1.35rem; margin-top: .4rem; }
 .citation-chart-links a, .citation-guide summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--site-primary); text-decoration: underline; text-underline-offset: .18em; font-size: var(--site-font-meta); }
 .citation-guide summary { display: list-item; align-content: center; width: fit-content; cursor: pointer; }
-.citation-guide p { max-width: 75ch; margin: .3rem 0 .65rem; color: var(--site-muted); font-size: var(--site-font-meta); }
+.citation-guide p { margin: .3rem 0 .65rem; color: var(--site-muted); font-size: var(--site-font-meta); }
 .citation-selected-title { margin: 0 0 .75rem; font-size: .95rem; font-weight: 700; color: var(--site-primary); }
 .citation-chart { scroll-margin-top: 90px; }
 .citation-marker-legend { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; list-style: none; padding: 0; margin: .3rem 0 0; color: var(--site-muted); font-size: var(--site-font-meta); }
@@ -2134,7 +2163,7 @@ body {
   :is(#presentations, .legacy-event-archive) .resource-actions { grid-column: 1; align-self: center; }
   :is(#presentations, .legacy-event-archive) .stream-image { grid-column: 2; align-self: center; margin-top: .45rem; }
 }
-.legacy-home :is(.activity-group-content, .exp-company, .bibliometrics-block th) a {
+.legacy-home :is(.activity-group-content, .exp-company) a {
   text-decoration: underline;
   text-underline-offset: .18em;
 }
@@ -2258,6 +2287,8 @@ body {
   flex: 0 0 auto;
   color: var(--site-muted);
 }
+
+#site-search [data-search-loading] { color: var(--site-primary); }
 
 #site-search .site-search-input {
   min-width: 0;
@@ -2627,22 +2658,18 @@ input::placeholder, textarea::placeholder { color: var(--site-muted); opacity: 1
     border-bottom: 1px solid var(--site-border);
   }
 
-  .bibliometrics-card h3 {
-    margin: 0 0 .65rem;
-    font: 400 1.2rem/1.3 var(--site-display);
-    letter-spacing: -.01em;
-  }
+  .bibliometrics-card h3 { margin: 0 0 .65rem; }
+  .bibliometrics-card h3, .citation-history-label { font-size: 1.2rem; }
 
   .bibliometrics-card dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .7rem; margin: 0; }
 
   .bibliometrics-card dt { color: var(--site-muted); font-size: var(--site-font-label); }
   .bibliometrics-card dd { margin: .15rem 0 0; }
-  .bibliometrics-card h3 a { text-decoration: underline; text-underline-offset: .16em; text-decoration-thickness: 1px; }
 }
-@container metrics (max-width: 40rem) {
-  .citation-actions { grid-template-columns: 1fr; }
-  .citation-history, .bibliometrics-updated { grid-area: auto; }
-  .bibliometrics-updated { justify-self: start; min-height: 0; margin-top: .65rem; }
+@container metrics (max-width: 30rem) {
+  .citation-change-list li { grid-template-columns: minmax(0, 1fr) auto; gap: .2rem .75rem; }
+  .citation-change-title { grid-column: 1 / -1; }
+  .citation-change-count { grid-column: 1; }
 }
 
 @media (max-width: 380px) {

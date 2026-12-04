@@ -198,6 +198,12 @@
           "citations": 787,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 790,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
         }
       ]
     },
@@ -384,6 +390,12 @@
           "citations": 389,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 392,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
         }
       ]
     },
@@ -532,6 +544,12 @@
         {
           "date": "2026-12-02",
           "citations": 280,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 281,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
         }
@@ -720,10 +738,102 @@
           "citations": 219,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 220,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
         }
       ]
     }
   ],
+  "recent_changes": {
+    "from": "2026-11-04",
+    "to": "2026-12-04",
+    "from_at": "2026-11-04T14:08:06Z",
+    "source": "Google Scholar",
+    "source_url": "https://scholar.google.com/citations?user=ocK0qRUAAAAJ",
+    "previous_total": 760,
+    "current_total": 790,
+    "delta": 30,
+    "changes": [
+      {
+        "id": "-f6ydRqryjwC",
+        "title": "Large Language Models for Combinatorial Optimization: A Systematic Review",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A-f6ydRqryjwC",
+        "previous": 67,
+        "current": 81,
+        "delta": 14
+      },
+      {
+        "id": "qxL8FJ1GzNcC",
+        "title": "Cognitive Biases in Fact-Checking and Their Countermeasures: A Review",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AqxL8FJ1GzNcC",
+        "previous": 106,
+        "current": 112,
+        "delta": 6
+      },
+      {
+        "id": "4DMP91E08xMC",
+        "title": "Crowdsourced Fact-Checking: Does it Actually Work?",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A4DMP91E08xMC",
+        "previous": 53,
+        "current": 56,
+        "delta": 3
+      },
+      {
+        "id": "kNdYIx-mwKoC",
+        "title": "The Effects of Crowd Worker Biases in Fact-Checking Tasks",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AkNdYIx-mwKoC",
+        "previous": 61,
+        "current": 63,
+        "delta": 2
+      },
+      {
+        "id": "UeHWp8X0CEIC",
+        "title": "Can The Crowd Identify Misinformation Objectively? The Effects of Judgment Scale and Assessor's Background",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AUeHWp8X0CEIC",
+        "previous": 95,
+        "current": 96,
+        "delta": 1
+      },
+      {
+        "id": "hqOjcs7Dif8C",
+        "title": "Can The Crowd Judge Truthfulness? A Longitudinal Study on Recent Misinformation About COVID-19",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AhqOjcs7Dif8C",
+        "previous": 44,
+        "current": 45,
+        "delta": 1
+      },
+      {
+        "id": "Y0pCki6q_DkC",
+        "title": "The COVID-19 Infodemic: Can the Crowd Judge Recent Misinformation Objectively?",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AY0pCki6q_DkC",
+        "previous": 68,
+        "current": 69,
+        "delta": 1
+      },
+      {
+        "id": "0EnyYjriUFMC",
+        "title": "The Many Dimensions of Truthfulness: Crowdsourcing Misinformation Assessments on a Multidimensional Scale",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A0EnyYjriUFMC",
+        "previous": 101,
+        "current": 102,
+        "delta": 1
+      },
+      {
+        "id": "M3ejUd6NZC8C",
+        "title": "Towards a Conversational-Based Agent for Health Services",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AM3ejUd6NZC8C",
+        "previous": 5,
+        "current": 6,
+        "delta": 1
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
   "papers": [
     {
       "id": "KlAtU1dfN6UC",
@@ -816,6 +926,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 21
+        },
+        {
+          "date": "2026-12-04",
           "citations": 21
         }
       ],
@@ -940,6 +1054,10 @@
         {
           "date": "2026-12-02",
           "citations": 0
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 0
         }
       ],
       "annual": {
@@ -1041,6 +1159,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 1
+        },
+        {
+          "date": "2026-12-04",
           "citations": 1
         }
       ],
@@ -1149,6 +1271,10 @@
         {
           "date": "2026-12-02",
           "citations": 0
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 0
         }
       ],
       "annual": {
@@ -1250,6 +1376,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 14
+        },
+        {
+          "date": "2026-12-04",
           "citations": 14
         }
       ],
@@ -1378,6 +1508,10 @@
         {
           "date": "2026-12-02",
           "citations": 1
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 1
         }
       ],
       "annual": {
@@ -1484,6 +1618,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 3
+        },
+        {
+          "date": "2026-12-04",
           "citations": 3
         }
       ],
@@ -1616,6 +1754,10 @@
         {
           "date": "2026-12-02",
           "citations": 96
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 96
         }
       ],
       "annual": {
@@ -1747,6 +1889,10 @@
         {
           "date": "2026-12-02",
           "citations": 45
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 45
         }
       ],
       "annual": {
@@ -1870,11 +2016,15 @@
         {
           "date": "2026-12-02",
           "citations": 110
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 112
         }
       ],
       "annual": {
-        "checked_on": "2026-12-02",
-        "total": 110,
+        "checked_on": "2026-12-04",
+        "total": 112,
         "years": [
           {
             "year": 2023,
@@ -1890,7 +2040,7 @@
           },
           {
             "year": 2026,
-            "citations": 43
+            "citations": 45
           }
         ]
       },
@@ -1988,6 +2138,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 16
+        },
+        {
+          "date": "2026-12-04",
           "citations": 16
         }
       ],
@@ -2112,6 +2266,10 @@
         {
           "date": "2026-12-02",
           "citations": 56
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 56
         }
       ],
       "annual": {
@@ -2227,6 +2385,10 @@
         {
           "date": "2026-12-02",
           "citations": 1
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 1
         }
       ],
       "annual": {
@@ -2333,6 +2495,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 5
+        },
+        {
+          "date": "2026-12-04",
           "citations": 5
         }
       ],
@@ -2465,6 +2631,10 @@
         {
           "date": "2026-12-02",
           "citations": 0
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 0
         }
       ],
       "annual": {
@@ -2566,6 +2736,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 14
+        },
+        {
+          "date": "2026-12-04",
           "citations": 14
         }
       ],
@@ -2685,6 +2859,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 5
+        },
+        {
+          "date": "2026-12-04",
           "citations": 5
         }
       ],
@@ -2817,6 +2995,10 @@
         {
           "date": "2026-12-02",
           "citations": 11
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 11
         }
       ],
       "annual": {
@@ -2932,6 +3114,10 @@
         {
           "date": "2026-12-02",
           "citations": 2
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 2
         }
       ],
       "annual": {
@@ -3039,6 +3225,10 @@
         {
           "date": "2026-12-02",
           "citations": 1
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 1
         }
       ],
       "annual": {
@@ -3145,6 +3335,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 4
+        },
+        {
+          "date": "2026-12-04",
           "citations": 4
         }
       ],
@@ -3256,6 +3450,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 3
+        },
+        {
+          "date": "2026-12-04",
           "citations": 3
         }
       ],
@@ -3392,6 +3590,10 @@
         {
           "date": "2026-12-02",
           "citations": 15
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 15
         }
       ],
       "annual": {
@@ -3511,6 +3713,10 @@
         {
           "date": "2026-12-02",
           "citations": 0
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 0
         }
       ],
       "annual": {
@@ -3612,6 +3818,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 1
+        },
+        {
+          "date": "2026-12-04",
           "citations": 1
         }
       ],
@@ -3720,11 +3930,15 @@
         {
           "date": "2026-12-02",
           "citations": 80
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 81
         }
       ],
       "annual": {
-        "checked_on": "2026-11-30",
-        "total": 80,
+        "checked_on": "2026-12-04",
+        "total": 81,
         "years": [
           {
             "year": 2025,
@@ -3732,7 +3946,7 @@
           },
           {
             "year": 2026,
-            "citations": 67
+            "citations": 68
           }
         ]
       },
@@ -3830,6 +4044,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 10
+        },
+        {
+          "date": "2026-12-04",
           "citations": 10
         }
       ],
@@ -3950,6 +4168,10 @@
         {
           "date": "2026-12-02",
           "citations": 3
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 3
         }
       ],
       "annual": {
@@ -4057,6 +4279,10 @@
         {
           "date": "2026-12-02",
           "citations": 0
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 0
         }
       ],
       "annual": {
@@ -4158,6 +4384,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 2
+        },
+        {
+          "date": "2026-12-04",
           "citations": 2
         }
       ],
@@ -4265,6 +4495,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 8
+        },
+        {
+          "date": "2026-12-04",
           "citations": 8
         }
       ],
@@ -4397,6 +4631,10 @@
         {
           "date": "2026-12-02",
           "citations": 0
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 0
         }
       ],
       "annual": {
@@ -4498,6 +4736,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 69
+        },
+        {
+          "date": "2026-12-04",
           "citations": 69
         }
       ],
@@ -4630,6 +4872,10 @@
         {
           "date": "2026-12-02",
           "citations": 63
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 63
         }
       ],
       "annual": {
@@ -4753,6 +4999,10 @@
         {
           "date": "2026-12-02",
           "citations": 1
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 1
         }
       ],
       "annual": {
@@ -4859,6 +5109,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 102
+        },
+        {
+          "date": "2026-12-04",
           "citations": 102
         }
       ],
@@ -4987,6 +5241,10 @@
         {
           "date": "2026-12-02",
           "citations": 6
+        },
+        {
+          "date": "2026-12-04",
+          "citations": 6
         }
       ],
       "annual": {
@@ -5101,6 +5359,10 @@
         },
         {
           "date": "2026-12-02",
+          "citations": 18
+        },
+        {
+          "date": "2026-12-04",
           "citations": 18
         }
       ],

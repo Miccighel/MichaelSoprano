@@ -141,11 +141,14 @@ e usare nei sorgenti CV i file `scholar-citations-YYYY-MM-DDTHHMMSSZ.json` e
 mantiene entrambe le rilevazioni e il grafico usa quella più recente.
 
 La sincronizzazione genera `site/data/citation-history.json`: confronta
-le rilevazioni consecutive della stessa fonte, include aumenti e diminuzioni,
-e distingue articoli aggiunti o rimossi. Il riepilogo è disponibile sotto
-la tabella delle metriche, in “Latest citation changes”. Sono differenze tra
-rilevazioni, non date di pubblicazione delle citazioni. La raccolta resta
-manuale: il confronto e la presentazione sono automatici, non lo scraping.
+le rilevazioni consecutive della stessa fonte. Sotto la tabella delle
+metriche, “Recent citation changes” usa invece il riepilogo in
+`site/data/citation-series.json`: confronta l'ultimo rilevamento con quello
+disponibile più vicino a 30 giorni prima, senza scendere sotto i 30 giorni
+se lo storico lo permette. Mostra le date effettive, il saldo netto per paper
+e le eventuali aggiunte o rimozioni dal profilo. Le differenze riflettono
+i conteggi osservati, non le date di pubblicazione delle citazioni.
+La raccolta resta manuale; il confronto e la presentazione sono automatici.
 
 La pagina `/citation-history/` usa `site/data/citation-series.json`, generato
 dalla stessa sincronizzazione. Mostra la somma cumulata delle citazioni annuali di Scholar.

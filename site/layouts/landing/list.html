@@ -102,35 +102,58 @@
                     </article>
                   {{ end }}
                 </div>
-                <div class="citation-actions">
-                <a class="citation-explore-link" href="/citation-history/"><span>Google Scholar citation history</span><i class="fas fa-arrow-right citation-action-arrow" aria-hidden="true"></i></a>
-                {{ with index hugo.Data "citation-history" }}
+                {{ with (index hugo.Data "citation-series").recent_changes }}
+                  {{ $from := time.AsTime .from }}
+                  {{ $to := time.AsTime .to }}
                   <details class="citation-history">
-                    <summary><span>Latest changes</span><i class="fas fa-chevron-down citation-action-arrow" aria-hidden="true"></i></summary>
-                    {{ range first 1 . }}
-                      <section class="citation-history-period">
-                        <h3>{{ time.Format "Jan 2, 2006" .from }}{{ if ne .from .to }} – {{ time.Format "Jan 2, 2006" .to }}{{ end }}</h3>
-                        <p class="citation-history-total"><a href="{{ .source_url }}" target="_blank" rel="noopener">{{ .source }}</a>: {{ .previous_total }} → {{ .current_total }} citations ({{ if gt .delta 0 }}+{{ end }}{{ .delta }})</p>
-                        {{ with .changes }}
-                          <ul class="citation-change-list">
-                            {{ range . }}
-                              <li><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a><span class="citation-change-count">{{ .previous }} → {{ .current }} <strong>({{ if gt .delta 0 }}+{{ end }}{{ .delta }})</strong></span></li>
+                    <summary>
+                      <span class="citation-history-label">Recent citation changes</span>
+                      <span class="citation-history-net"><strong>{{ if gt .delta 0 }}+{{ end }}{{ .delta }}</strong> {{ if eq (math.Abs .delta) 1 }}citation{{ else }}citations{{ end }}</span>
+                      <i class="fas fa-chevron-down citation-action-arrow" aria-hidden="true"></i>
+                    </summary>
+                    <div class="citation-history-period">
+                      <div class="citation-history-context">
+                        <p>
+                          <a href="{{ .source_url }}" target="_blank" rel="noopener">{{ .source }}</a>
+                          <span class="citation-history-dates">
+                            <span aria-hidden="true">·</span>
+                            {{ if ne .from .to }}
+                              <time datetime="{{ .from }}">{{ if eq $from.Year $to.Year }}{{ time.Format "Jan 2" $from }}{{ else }}{{ time.Format "Jan 2, 2006" $from }}{{ end }}</time> –
                             {{ end }}
-                          </ul>
-                        {{ else }}<p>No count changes among papers present in both checks.</p>{{ end }}
-                        {{ with .added }}
-                          <p>Added to the profile since the previous check:</p>
+                            <time datetime="{{ .to }}">{{ time.Format "Jan 2, 2006" $to }}</time>
+                          </span>
+                        </p>
+                        <p class="citation-history-total"><span>{{ .previous_total }} → {{ .current_total }}</span> total citations</p>
+                      </div>
+                      {{ with .changes }}
+                        <ul class="citation-change-list" role="list">
+                          {{ range . }}
+                            <li>
+                              <a class="citation-change-title" href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a>
+                              <span class="citation-change-count">{{ .previous }} → {{ .current }}</span>
+                              <strong class="citation-change-delta">{{ if gt .delta 0 }}+{{ end }}{{ .delta }}</strong>
+                            </li>
+                          {{ end }}
+                        </ul>
+                      {{ else }}<p class="citation-history-note">No count changes among papers present in both checks.</p>{{ end }}
+                      {{ with .added }}
+                        <div class="citation-history-note">
+                          <p>Added to the profile during this period:</p>
                           <ul>{{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a> · {{ .current }} citations</li>{{ end }}</ul>
-                        {{ end }}
-                        {{ with .removed }}
+                        </div>
+                      {{ end }}
+                      {{ with .removed }}
+                        <div class="citation-history-note">
                           <p>No longer listed in the profile:</p>
-                          <ul>{{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a> · {{ .previous }} citations at the previous check</li>{{ end }}</ul>
-                        {{ end }}
-                      </section>
-                    {{ end }}
+                          <ul>{{ range . }}<li><a href="{{ .url }}" target="_blank" rel="noopener">{{ .title }}</a> · {{ .previous }} citations at the start of the period</li>{{ end }}</ul>
+                        </div>
+                      {{ end }}
+                    </div>
                   </details>
                 {{ end }}
-                <p class="bibliometrics-updated">Last updated: {{ $metrics.last_updated }}</p>
+                <div class="citation-actions">
+                  <a class="citation-explore-link" href="/citation-history/"><span>Google Scholar citation history</span><i class="fas fa-arrow-right citation-action-arrow" aria-hidden="true"></i></a>
+                  <p class="bibliometrics-updated">Last updated: {{ $metrics.last_updated }}</p>
                 </div>
               </div>
             {{ else if eq .id "publications" }}
