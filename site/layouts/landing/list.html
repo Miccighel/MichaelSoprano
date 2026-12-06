@@ -153,7 +153,15 @@
                 {{ end }}
                 <div class="citation-actions">
                   <a class="citation-explore-link" href="/citation-history/"><span>Google Scholar citation history</span><i class="fas fa-arrow-right citation-action-arrow" aria-hidden="true"></i></a>
-                  <p class="bibliometrics-updated">Last updated: {{ $metrics.last_updated }}</p>
+                  <p class="bibliometrics-updated">
+                    Last updated: <time datetime="{{ $metrics.checked_on }}">{{ $metrics.last_updated }}</time>
+                    {{ range $metrics.sources }}
+                      {{ $checked := .checked_on | default $metrics.checked_on }}
+                      {{ if ne $checked $metrics.checked_on }}
+                        <span class="bibliometrics-source-date">{{ .name }} checked <time datetime="{{ $checked }}">{{ time.Format "Jan 2, 2006" $checked }}</time></span>
+                      {{ end }}
+                    {{ end }}
+                  </p>
                 </div>
               </div>
             {{ else if eq .id "publications" }}
