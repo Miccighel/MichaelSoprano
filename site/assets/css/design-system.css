@@ -362,7 +362,8 @@ body {
 .bibliometrics-block :is(.bibliometrics-table th a, .bibliometrics-card h3 a, .citation-change-title):is(:hover, :focus-visible),
 .citation-explore-link:is(:hover, :focus-visible) > span { text-decoration: underline; text-underline-offset: .2em; }
 .citation-actions { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1.25rem; margin-top: .25rem; }
-.bibliometrics-updated { margin: 0; color: var(--site-muted); }
+.bibliometrics-updated { margin: 0; color: var(--site-muted); text-align: end; }
+.bibliometrics-source-date { display: block; }
 .citation-actions .citation-explore-link {
   display: inline-flex; align-items: center; gap: .45rem; min-height: 44px;
   color: var(--site-primary);
@@ -2667,6 +2668,7 @@ input::placeholder, textarea::placeholder { color: var(--site-muted); opacity: 1
   .bibliometrics-card dd { margin: .15rem 0 0; }
 }
 @container metrics (max-width: 30rem) {
+  .bibliometrics-updated { text-align: start; }
   .citation-change-list li { grid-template-columns: minmax(0, 1fr) auto; gap: .2rem .75rem; }
   .citation-change-title { grid-column: 1 / -1; }
   .citation-change-count { grid-column: 1; }

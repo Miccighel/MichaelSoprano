@@ -1,5 +1,26 @@
 [
   {
+    "from": "2026-12-04",
+    "to": "2026-12-06",
+    "source": "Google Scholar",
+    "source_url": "https://scholar.google.com/citations?user=ocK0qRUAAAAJ",
+    "previous_total": 790,
+    "current_total": 791,
+    "delta": 1,
+    "changes": [
+      {
+        "id": "4DMP91E08xMC",
+        "title": "Crowdsourced Fact-Checking: Does it Actually Work?",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A4DMP91E08xMC",
+        "previous": 56,
+        "current": 57,
+        "delta": 1
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
+  {
     "from": "2026-12-02",
     "to": "2026-12-04",
     "source": "Google Scholar",
