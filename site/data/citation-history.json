@@ -1,5 +1,34 @@
 [
   {
+    "from": "2026-12-06",
+    "to": "2026-12-08",
+    "source": "Google Scholar",
+    "source_url": "https://scholar.google.com/citations?user=ocK0qRUAAAAJ",
+    "previous_total": 791,
+    "current_total": 792,
+    "delta": 1,
+    "changes": [
+      {
+        "id": "-f6ydRqryjwC",
+        "title": "Large Language Models for Combinatorial Optimization: A Systematic Review",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A-f6ydRqryjwC",
+        "previous": 81,
+        "current": 83,
+        "delta": 2
+      },
+      {
+        "id": "0EnyYjriUFMC",
+        "title": "The Many Dimensions of Truthfulness: Crowdsourcing Misinformation Assessments on a Multidimensional Scale",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A0EnyYjriUFMC",
+        "previous": 102,
+        "current": 101,
+        "delta": -1
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
+  {
     "from": "2026-12-04",
     "to": "2026-12-06",
     "source": "Google Scholar",
