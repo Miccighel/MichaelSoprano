@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "files": {
-    "static/media/CVs/Curriculum_Vitae_EN.pdf": "73c30092db528f3599385a854efaf50527152ca5dd480b7575f7d937b4f44267",
-    "static/media/CVs/Curriculum_Vitae_IT.pdf": "45aa84d7231ff846bfee13145a4421be8b83d713c6b7f97b9af5dc889eb7a06f",
+    "static/media/CVs/Curriculum_Vitae_EN.pdf": "7ad53416924796774a5d646a82d785903b4da455fc9210fa7fdefe8a045c3b8a",
+    "static/media/CVs/Curriculum_Vitae_IT.pdf": "a3fcb24d74b9b9f52f7c5dece0295cb27da95a4629af9b60b15f24014fa44d6e",
     "data/bibliometrics.json": "368c691f94dc1c10438541f4683fc98eb87ad24df0b344dd7f545c1476c9ed68",
     "data/citation-history.json": "4b7394e4aee26d5546704ba07a3bd1ababb0808f4712b4d14b8bf7b0bcafa43e",
     "data/citation-series.json": "f2122eeefe249f13a65c8f3f33768bfe8a97af74e858c1ef88a990ab3a35e4c5"

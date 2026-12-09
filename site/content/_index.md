@@ -44,8 +44,14 @@ sections:
 - block: markdown
   id: academic_activity
   content:
-    title: Activity
+    title: Academic Activity
     text: |-
+      ### Editorial Roles
+
+      #### 2026
+
+      - [Human Reasoning and Large Language Models: Alignments and Divergences](https://www.sciencedirect.com/special-issue/337537/human-reasoning-and-large-language-models-alignments-and-divergences), special issue of *Information Processing & Management* (Elsevier). **Guest Editor** since December.
+
       ### Organizational Roles
 
       #### 2027
@@ -96,12 +102,6 @@ sections:
       #### 2021
 
       - Third Symposium on Biases in Human Computation and Crowdsourcing (*BHCC 2021*), Delft, Netherlands (online). **Program Committee Member**
-
-      ### Editorial Roles
-
-      #### 2026
-
-      - [Human Reasoning and Large Language Models: Alignments and Divergences](https://www.sciencedirect.com/special-issue/337537/human-reasoning-and-large-language-models-alignments-and-divergences), special issue of *Information Processing & Management* (Elsevier). **Guest Editor**.
 
       ### Reviewing Activities
 
