@@ -1,5 +1,50 @@
 [
   {
+    "from": "2026-12-10",
+    "to": "2026-12-13",
+    "source": "Google Scholar",
+    "source_url": "https://scholar.google.com/citations?user=ocK0qRUAAAAJ",
+    "previous_total": 793,
+    "current_total": 801,
+    "delta": 8,
+    "changes": [
+      {
+        "id": "-f6ydRqryjwC",
+        "title": "Large Language Models for Combinatorial Optimization: A Systematic Review",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A-f6ydRqryjwC",
+        "previous": 84,
+        "current": 88,
+        "delta": 4
+      },
+      {
+        "id": "qxL8FJ1GzNcC",
+        "title": "Cognitive Biases in Fact-Checking and Their Countermeasures: A Review",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AqxL8FJ1GzNcC",
+        "previous": 112,
+        "current": 114,
+        "delta": 2
+      },
+      {
+        "id": "_kc_bZDykSQC",
+        "title": "How Many Crowd Workers Do I Need? On Statistical Power When Crowdsourcing Relevance Judgments",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A_kc_bZDykSQC",
+        "previous": 15,
+        "current": 16,
+        "delta": 1
+      },
+      {
+        "id": "mVmsd5A6BfQC",
+        "title": "Longitudinal Loyalty: Understanding the Barriers to Running Longitudinal Studies on Crowdsourcing Platforms",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AmVmsd5A6BfQC",
+        "previous": 10,
+        "current": 11,
+        "delta": 1
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
+  {
     "from": "2026-12-08",
     "to": "2026-12-10",
     "source": "Google Scholar",
