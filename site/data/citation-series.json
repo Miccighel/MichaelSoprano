@@ -228,6 +228,12 @@
           "citations": 801,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 802,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
         }
       ]
     },
@@ -444,6 +450,12 @@
           "citations": 398,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 398,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
         }
       ]
     },
@@ -616,6 +628,12 @@
         {
           "date": "2026-12-13",
           "citations": 286,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 288,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
         }
@@ -834,26 +852,32 @@
           "citations": 222,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 224,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
         }
       ]
     }
   ],
   "recent_changes": {
-    "from": "2026-11-09",
-    "to": "2026-12-13",
+    "from": "2026-11-16",
+    "to": "2026-12-17",
     "source": "Google Scholar",
     "source_url": "https://scholar.google.com/citations?user=ocK0qRUAAAAJ",
-    "previous_total": 765,
-    "current_total": 801,
-    "delta": 36,
+    "previous_total": 768,
+    "current_total": 802,
+    "delta": 34,
     "changes": [
       {
         "id": "-f6ydRqryjwC",
         "title": "Large Language Models for Combinatorial Optimization: A Systematic Review",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A-f6ydRqryjwC",
-        "previous": 68,
+        "previous": 70,
         "current": 88,
-        "delta": 20
+        "delta": 18
       },
       {
         "id": "qxL8FJ1GzNcC",
@@ -872,19 +896,19 @@
         "delta": 3
       },
       {
-        "id": "kNdYIx-mwKoC",
-        "title": "The Effects of Crowd Worker Biases in Fact-Checking Tasks",
-        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AkNdYIx-mwKoC",
-        "previous": 61,
-        "current": 63,
-        "delta": 2
-      },
-      {
         "id": "hqOjcs7Dif8C",
         "title": "Can The Crowd Judge Truthfulness? A Longitudinal Study on Recent Misinformation About COVID-19",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AhqOjcs7Dif8C",
         "previous": 44,
         "current": 45,
+        "delta": 1
+      },
+      {
+        "id": "3fE2CSJIrl8C",
+        "title": "Crowd_Frame: A Simple and Complete Framework to Deploy Complex Crowdsourcing Tasks Off-the-shelf",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A3fE2CSJIrl8C",
+        "previous": 16,
+        "current": 17,
         "delta": 1
       },
       {
@@ -901,6 +925,14 @@
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AmVmsd5A6BfQC",
         "previous": 10,
         "current": 11,
+        "delta": 1
+      },
+      {
+        "id": "kNdYIx-mwKoC",
+        "title": "The Effects of Crowd Worker Biases in Fact-Checking Tasks",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AkNdYIx-mwKoC",
+        "previous": 62,
+        "current": 63,
         "delta": 1
       },
       {
@@ -1027,6 +1059,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 21
+        },
+        {
+          "date": "2026-12-17",
           "citations": 21
         }
       ],
@@ -1171,6 +1207,10 @@
         {
           "date": "2026-12-13",
           "citations": 0
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 0
         }
       ],
       "annual": {
@@ -1292,6 +1332,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 1
+        },
+        {
+          "date": "2026-12-17",
           "citations": 1
         }
       ],
@@ -1420,6 +1464,10 @@
         {
           "date": "2026-12-13",
           "citations": 0
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 0
         }
       ],
       "annual": {
@@ -1541,6 +1589,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 14
+        },
+        {
+          "date": "2026-12-17",
           "citations": 14
         }
       ],
@@ -1689,6 +1741,10 @@
         {
           "date": "2026-12-13",
           "citations": 1
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 1
         }
       ],
       "annual": {
@@ -1815,6 +1871,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 3
+        },
+        {
+          "date": "2026-12-17",
           "citations": 3
         }
       ],
@@ -1967,6 +2027,10 @@
         {
           "date": "2026-12-13",
           "citations": 96
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 96
         }
       ],
       "annual": {
@@ -2118,6 +2182,10 @@
         {
           "date": "2026-12-13",
           "citations": 45
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 45
         }
       ],
       "annual": {
@@ -2261,6 +2329,10 @@
         {
           "date": "2026-12-13",
           "citations": 114
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 114
         }
       ],
       "annual": {
@@ -2400,11 +2472,15 @@
         {
           "date": "2026-12-13",
           "citations": 16
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 17
         }
       ],
       "annual": {
-        "checked_on": "2026-10-22",
-        "total": 16,
+        "checked_on": "2026-12-17",
+        "total": 17,
         "years": [
           {
             "year": 2022,
@@ -2424,7 +2500,7 @@
           },
           {
             "year": 2026,
-            "citations": 1
+            "citations": 2
           }
         ]
       },
@@ -2542,6 +2618,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 57
+        },
+        {
+          "date": "2026-12-17",
           "citations": 57
         }
       ],
@@ -2678,6 +2758,10 @@
         {
           "date": "2026-12-13",
           "citations": 1
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 1
         }
       ],
       "annual": {
@@ -2804,6 +2888,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 5
+        },
+        {
+          "date": "2026-12-17",
           "citations": 5
         }
       ],
@@ -2956,6 +3044,10 @@
         {
           "date": "2026-12-13",
           "citations": 0
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 0
         }
       ],
       "annual": {
@@ -3077,6 +3169,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 14
+        },
+        {
+          "date": "2026-12-17",
           "citations": 14
         }
       ],
@@ -3216,6 +3312,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 5
+        },
+        {
+          "date": "2026-12-17",
           "citations": 5
         }
       ],
@@ -3368,6 +3468,10 @@
         {
           "date": "2026-12-13",
           "citations": 11
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 11
         }
       ],
       "annual": {
@@ -3503,6 +3607,10 @@
         {
           "date": "2026-12-13",
           "citations": 2
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 2
         }
       ],
       "annual": {
@@ -3630,6 +3738,10 @@
         {
           "date": "2026-12-13",
           "citations": 1
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 1
         }
       ],
       "annual": {
@@ -3756,6 +3868,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 4
+        },
+        {
+          "date": "2026-12-17",
           "citations": 4
         }
       ],
@@ -3887,6 +4003,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 3
+        },
+        {
+          "date": "2026-12-17",
           "citations": 3
         }
       ],
@@ -4043,6 +4163,10 @@
         {
           "date": "2026-12-13",
           "citations": 16
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 16
         }
       ],
       "annual": {
@@ -4182,6 +4306,10 @@
         {
           "date": "2026-12-13",
           "citations": 0
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 0
         }
       ],
       "annual": {
@@ -4303,6 +4431,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 1
+        },
+        {
+          "date": "2026-12-17",
           "citations": 1
         }
       ],
@@ -4430,6 +4562,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 88
+        },
+        {
+          "date": "2026-12-17",
           "citations": 88
         }
       ],
@@ -4561,6 +4697,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 11
+        },
+        {
+          "date": "2026-12-17",
           "citations": 11
         }
       ],
@@ -4697,6 +4837,10 @@
         {
           "date": "2026-12-13",
           "citations": 3
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 3
         }
       ],
       "annual": {
@@ -4824,6 +4968,10 @@
         {
           "date": "2026-12-13",
           "citations": 0
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 0
         }
       ],
       "annual": {
@@ -4945,6 +5093,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 2
+        },
+        {
+          "date": "2026-12-17",
           "citations": 2
         }
       ],
@@ -5072,6 +5224,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 8
+        },
+        {
+          "date": "2026-12-17",
           "citations": 8
         }
       ],
@@ -5224,6 +5380,10 @@
         {
           "date": "2026-12-13",
           "citations": 0
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 0
         }
       ],
       "annual": {
@@ -5345,6 +5505,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 69
+        },
+        {
+          "date": "2026-12-17",
           "citations": 69
         }
       ],
@@ -5497,6 +5661,10 @@
         {
           "date": "2026-12-13",
           "citations": 63
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 63
         }
       ],
       "annual": {
@@ -5640,6 +5808,10 @@
         {
           "date": "2026-12-13",
           "citations": 1
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 1
         }
       ],
       "annual": {
@@ -5766,6 +5938,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 101
+        },
+        {
+          "date": "2026-12-17",
           "citations": 101
         }
       ],
@@ -5914,6 +6090,10 @@
         {
           "date": "2026-12-13",
           "citations": 6
+        },
+        {
+          "date": "2026-12-17",
+          "citations": 6
         }
       ],
       "annual": {
@@ -6048,6 +6228,10 @@
         },
         {
           "date": "2026-12-13",
+          "citations": 18
+        },
+        {
+          "date": "2026-12-17",
           "citations": 18
         }
       ],

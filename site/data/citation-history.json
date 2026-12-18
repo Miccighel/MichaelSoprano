@@ -1,5 +1,26 @@
 [
   {
+    "from": "2026-12-13",
+    "to": "2026-12-17",
+    "source": "Google Scholar",
+    "source_url": "https://scholar.google.com/citations?user=ocK0qRUAAAAJ",
+    "previous_total": 801,
+    "current_total": 802,
+    "delta": 1,
+    "changes": [
+      {
+        "id": "3fE2CSJIrl8C",
+        "title": "Crowd_Frame: A Simple and Complete Framework to Deploy Complex Crowdsourcing Tasks Off-the-shelf",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A3fE2CSJIrl8C",
+        "previous": 16,
+        "current": 17,
+        "delta": 1
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
+  {
     "from": "2026-12-10",
     "to": "2026-12-13",
     "source": "Google Scholar",

@@ -1,9 +1,9 @@
 ---
 title: Information Analysis and Processing for Training (Master's Degree, 2026/2027)
 subtitle: Science in Preventive and Adapted Physical Activity · University of Udine
-summary: Data quality, relational database design and SQL for sport, with examples from football and road cycling.
+summary: Data quality, relational database design and SQL for sport, with a cycling race database built and queried in SQLite.
 date: '2026-09-28T10:00:00+02:00'
-course_updated: '2026-11-27'
+course_updated: '2026-12-17'
 draft: false
 url: /post/information-analysis-for-training-masters/2026-2027/
 course_parent: /post/information-analysis-for-training-masters/
@@ -14,7 +14,7 @@ authors: [admin]
 
 ## About this edition
 
-I start with a question about training logs: does one row represent an athlete, a session or a single measurement? Students first learn to interpret and check these records. They then design a database for a football championship and learn how SQL can answer questions about sports data. Familiarity with spreadsheets and basic descriptive statistics is useful.
+I used a training log to introduce data quality and a football championship to explain database design. The main practical case was a cycling race database. Students worked with the requirements, compared possible designs and used SQLite to produce a report on results from four stages of the *Giro della Regione Friuli Venezia Giulia*. Familiarity with spreadsheets and basic descriptive statistics is useful.
 
 - **Degree:** Master's Degree in Science in Preventive and Adapted Physical Activity, University of Udine
 - **Course:** *Sistemi di Analisi ed Elaborazione delle Informazioni per l'Allenamento* (MM2542)
@@ -30,30 +30,29 @@ I start with a question about training logs: does one row represent an athlete, 
 
 ### Module 1: Data quality and organisation
 
-- **Interpreting a dataset.** Decide what one row represents: an athlete, a session or a measurement. Distinguish the population from the sample and check what each variable measures, on which scale and in which units.
-- **Checking data quality.** Check units, formats and metadata before deciding whether a value is missing, duplicated or simply unusual. Keep the original measurements and document corrections so another person can repeat them.
-- **Organising records.** Store athlete details separately from training sessions and link them with identifiers. This avoids having to update the same information in several rows.
+- **Interpreting a dataset.** Decide what one row represents: an athlete, a session or a measurement. Distinguish the population from the sample and use data types, measurement scales, units and metadata to interpret the values.
+- **Checking and preparing data.** In a training log, check for missing values, duplicates, inconsistent formats and unusual measurements. Convert durations to a common unit, but do not replace a missing or unusual value without evidence. Keep the original data and document the changes so someone else can repeat them.
+- **Organising records.** Store athlete details separately from training sessions and link them with identifiers. This avoids entering the same fact repeatedly and makes it possible to check that each session refers to an existing athlete.
 
 ### Module 2: Relational database design
 
-- **Databases and conceptual design.** Define what the database needs to record and what its management system (DBMS) does. In an entity and relationship (ER) diagram, distinguish entities, their attributes and the identifiers that tell instances apart.
-- **Relationships and cardinality.** Specify how many times an entity can participate in a relationship and whether participation is optional. In a football championship, minutes played describe a player’s participation in a particular match, not the player or match alone. Other examples cover roles, recursive relationships and relationships involving three entities.
-- **Hierarchies.** Model different types of training session. A specific type inherits the attributes of a session. Two separate questions determine the constraints: must every session have a type, and can it have more than one?
-- **The relational model.** Distinguish a table’s schema from the rows it currently contains. Define allowed values and constraints, interpret `NULL`, choose a primary key and use foreign keys to refer to existing records.
-- **Translating an ER diagram into tables.** Apply the mapping rules to entities, attributes, relationships and hierarchies. In the championship database, a foreign key can link a player to a team, while a separate table records which players took part in which matches.
-- **Normalisation.** Examine what goes wrong when a participation record repeats facts about a match, player or team. Use functional dependencies and the first three normal forms to separate those facts, then check that the original information can be reconstructed.
-- **Database design exercise.** In the next exercise, students read a short description of what a database must record. They identify the entities and relationships, draw an ER diagram and turn it into tables with primary and foreign keys. They then check the design against the first three normal forms and use sample records to test the requirements. For example, if the same person can take part in several events, the tables should record each participation without repeating the person’s details.
+- **Requirements and conceptual design.** Decide what a database needs to record before choosing how to build it. An entity and relationship (ER) diagram describes entities, their attributes and identifiers, and the links between them. Cardinality sets the minimum and maximum number of links, including whether participation is optional.
+- **Relationships and hierarchies.** In a football championship, minutes played describe a player’s appearance in a particular match. Other examples cover recursive relationships and relationships among three entities. Training sessions illustrate hierarchies: swimming and running share basic session details but have different measurements.
+- **Relational schemas and keys.** Translate entities, relationships and hierarchies into tables. Distinguish a table’s schema from its contents, define allowed values and interpret `NULL`. Primary keys identify rows; foreign keys link records.
+- **Normalisation.** Use functional dependencies and the first three normal forms to spot and remove repeated facts about players, matches and teams. Check that the original information can still be reconstructed and that the design meets the requirements.
+- **Cycling database design exercise.** In the *Pedale Udinese* group exercise, students drew an ER diagram for riders, groups and races, translated it into tables and checked the first three normal forms. They compared a basic design with an extended one that stores annual registrations and individual time bonuses separately. The SQL module uses the extended design.
 
 ### Module 3: Managing and querying databases
 
-This module follows the design exercise. The planned topics are:
-
-- **Working with SQLite.** Use DBeaver to create and inspect tables, define keys and constraints, and insert, update or delete records.
-- **Answering questions with SQL.** Filter and sort results, count entries per race with `GROUP BY` and filter those counts with `HAVING`. Compare `JOIN` and `LEFT JOIN`: the choice matters when a report should also include races with no entries.
+- **SQLite and DBeaver.** Open a SQLite database in DBeaver, inspect its tables and relationships, and run and save SQL scripts.
+- **Tables and integrity constraints.** Create and modify tables in SQL. Define data types, required values and keys. In the cycling database, groups’ references update when a club’s identifier changes, but a club cannot be deleted while groups still refer to it.
+- **Loading and changing data.** Insert, update and delete rows using a sample of results from four stages of the *Giro della Regione Friuli Venezia Giulia* in 2022 and 2023, with simulated sprint bonuses. Import rider records from CSV and check that riders were registered for the season of their race.
+- **Queries and reports.** Select, filter and sort rows. Use `JOIN` to combine tables, `GROUP BY` to group results by stage and `HAVING` to filter groups. The report lists each stage’s date, location and distance, how many riders in the sample were classified, and their average time.
+- **Exporting results.** Export the report to CSV in DBeaver and check the column types and decimal separator when importing it into Excel with Power Query. This builds on the import and analysis work in the [Bachelor’s course](/post/information-analysis-for-training-bachelors/2026-2027/#programme).
 
 ## Materials
 
-Students can find slides, recordings and exercises in the course group on Microsoft Teams. The design materials also include the *Pedale Udinese* cycling club’s requirements and an example ER diagram. SQL scripts and sample SQLite databases are planned for the practical module.
+Students can find the slides, recordings and exercises in the course group on Microsoft Teams. The *Pedale Udinese* exercise includes the requirements, ER diagrams and relational schemas for both designs. The SQL materials include empty and populated SQLite databases, scripts for creating tables, loading and checking data, and running queries, as well as CSV files for importing rider records and reviewing the exported race report.
 
 For further reading, the recommended book is *Basi di dati. Progettazione concettuale, logica e SQL* by Giorgio M. Di Nunzio and Emanuele Di Buccio. The official SQLite and DBeaver documentation are useful references for practical work.
 
