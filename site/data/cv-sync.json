@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "files": {
-    "static/media/CVs/Curriculum_Vitae_EN.pdf": "d9d7c3d69d4ed5b7db8c62b793629cc87893b33d6d8bfafa596ccc79b4676273",
-    "static/media/CVs/Curriculum_Vitae_IT.pdf": "a628b078ad3c4b74b4679b0b7a843b8153e50b4f82d6f8920efd562d099afb37",
-    "data/bibliometrics.json": "a7b26b1bfb5dcc3237b3869bba02f1a1332f9b39804f0720a5dedcd00801b0c7",
-    "data/citation-history.json": "02b3c45bca3f443f1e717edd1301a9c15892893ad751562c55d0e8f34db65edf",
-    "data/citation-series.json": "ff9e40452208da3d9a037c43ed7c9db449022fd9b2c3e98a83d899d2a333b8bc"
+    "static/media/CVs/Curriculum_Vitae_EN.pdf": "19c001e3b7909bda7319b95dfb05174d56d9a540840e994cb98248012f3341c8",
+    "static/media/CVs/Curriculum_Vitae_IT.pdf": "72c82dc530cb418130f858995687e1c2190bf3df69625417eefa4decfe5f4c0b",
+    "data/bibliometrics.json": "d05d00d7982a296fdc6013f3a2ef6c2503adb117c7a6ff33bc43aa1f97aab7d4",
+    "data/citation-history.json": "18081549f8feac75b6243f89db90a1d779b0089683ebabb808c2be86c8c279c9",
+    "data/citation-series.json": "6e81ca7561df68c4de81f092413a7dc54309222a296e9de84a89e31e6a267d99"
   }
 }
