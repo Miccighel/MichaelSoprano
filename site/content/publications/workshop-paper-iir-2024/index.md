@@ -26,12 +26,13 @@ projects: []
 publishDate: '2024-10-24T15:30:30+01:00'
 publication_types:
 - paper-conference
-abstract: This extended abstract presents results from two recent studies aimed at
-  enhancing the practical application and effectiveness of fact-checking systems.
-  The first study demonstrates the practical viability of crowdsourcing in fact-checking
-  through an experimental evaluation using political public statements. The second
-  builds on this foundation by integrating crowdsourced data with large language models
-  and proposing a hybrid system that combines human insights with AI capabilities.
+abstract: >-
+  This extended abstract presents results from two recent studies [1, 2] aimed at enhancing the practical
+  application and effectiveness of fact-checking systems. La Barbera et al. [1] detail the implementation
+  of crowdsourcing in fact-checking, demonstrating its practical viability through experimental
+  evaluation using a dataset of political public statements. Zeng et al. [2] build on this foundation by
+  integrating crowdsourced data with Large Language Models, proposing the first hybrid system that
+  combines human insights and AI capabilities.
 publication:
   name: "*Proceedings of the 14th Italian Information Retrieval Workshop.*"
 links:

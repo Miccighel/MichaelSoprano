@@ -39,6 +39,8 @@ publication:
 identifiers:
   doi: 10.1145/3209978.3210108
 links:
+- type: pdf
+  url: https://dl.acm.org/doi/pdf/10.1145/3209978.3210108
 - type: code
   url: https://github.com/Miccighel/NewBestSub
 ---

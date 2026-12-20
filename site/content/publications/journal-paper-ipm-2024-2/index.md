@@ -56,6 +56,8 @@ publication:
 identifiers:
   doi: 10.1016/j.ipm.2024.103792
 links:
+- type: pdf
+  url: https://ir.cwi.nl/pub/34219/34219.pdf
 - type: materials
   url: https://osf.io/j7as8/
 ---

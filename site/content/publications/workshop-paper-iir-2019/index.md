@@ -34,5 +34,5 @@ publication:
   name: "*Proceedings of the 10th Italian Information Retrieval Workshop.*"
 links:
 - type: pdf
-  url: http://ceur-ws.org/Vol-2441/paper4.pdf
+  url: https://ceur-ws.org/Vol-2441/paper4.pdf
 ---

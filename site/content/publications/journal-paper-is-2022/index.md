@@ -47,6 +47,8 @@ publication:
 identifiers:
   doi: 10.1016/j.is.2022.102107
 links:
+- type: pdf
+  url: https://ir.cwi.nl/pub/32007/32007.pdf
 - type: code
   url: https://github.com/davideceolin/FAReviews
 ---
