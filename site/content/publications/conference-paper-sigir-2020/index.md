@@ -46,6 +46,8 @@ publication:
 identifiers:
   doi: 10.1145/3397271.3401112
 links:
+- type: pdf
+  url: https://dl.acm.org/doi/pdf/10.1145/3397271.3401112
 - type: preprint
   url: https://arxiv.org/abs/2005.06915
 - type: dataset

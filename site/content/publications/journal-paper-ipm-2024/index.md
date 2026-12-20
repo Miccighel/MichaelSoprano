@@ -53,4 +53,7 @@ publication:
     (JCR) Q1 (2022), Scimago (SJR) Q1 (2022).*"
 identifiers:
   doi: 10.1016/j.ipm.2024.103672
+links:
+- type: pdf
+  url: https://ir.cwi.nl/pub/33882/33882.pdf
 ---

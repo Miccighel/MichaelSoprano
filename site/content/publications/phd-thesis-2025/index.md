@@ -46,5 +46,5 @@ links:
 - type: code
   url: https://github.com/Miccighel/Crowd_Frame
 - type: pdf
-  url: https://arxiv.org/abs/2506.09221
+  url: https://arxiv.org/pdf/2506.09221
 ---

@@ -27,16 +27,21 @@ projects: []
 publishDate: '2021-09-15T15:00:00+01:00'
 publication_types:
 - article-journal
-abstract: To scale the size of Information Retrieval collections, crowdsourcing has
+abstract: >-
+  To scale the size of Information Retrieval collections, crowdsourcing has
   become a common way to collect relevance judgments at scale. Crowdsourcing experiments
-  usually employ 100-10,000 workers, but such a number is often decided in a heuristic
+  usually employ 100–10,000 workers, but such a number is often decided in a heuristic
   way. The downside is that the resulting dataset does not have any guarantee of meeting
   predefined statistical requirements as, for example, have enough statistical power
   to be able to distinguish in a statistically significant way between the relevance
-  of two documents. We propose a methodology adapted from literature on sound topic
+  of two documents.
+
+  We propose a methodology adapted from literature on sound topic
   set size design, based on t-test and ANOVA, which aims at guaranteeing the resulting
   dataset to meet a predefined set of statistical requirements. We validate our approach
-  on several public datasets. Our results show that we can reliably estimate the recommended
+  on several public datasets.
+
+  Our results show that we can reliably estimate the recommended
   number of workers needed to achieve statistical power, and that such estimation
   is dependent on the topic, while the effect of the relevance scale is limited. Furthermore,
   we found that such estimation is dependent on worker features such as agreement.

@@ -66,5 +66,5 @@ links:
 - type: materials
   url: https://osf.io/8swmv/
 - type: pdf
-  url: https://dl.acm.org/doi/pdf/10.1145/3722449.3722456
+  url: https://sigir.org/wp-content/uploads/2025/01/p07.pdf
 ---
