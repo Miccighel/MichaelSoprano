@@ -1,5 +1,66 @@
 [
   {
+    "from": "2026-12-17",
+    "to": "2026-12-20",
+    "source": "Google Scholar",
+    "source_url": "https://scholar.google.com/citations?user=ocK0qRUAAAAJ",
+    "previous_total": 802,
+    "current_total": 808,
+    "delta": 6,
+    "changes": [
+      {
+        "id": "UeHWp8X0CEIC",
+        "title": "Can The Crowd Identify Misinformation Objectively? The Effects of Judgment Scale and Assessor's Background",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AUeHWp8X0CEIC",
+        "previous": 96,
+        "current": 97,
+        "delta": 1
+      },
+      {
+        "id": "qxL8FJ1GzNcC",
+        "title": "Cognitive Biases in Fact-Checking and Their Countermeasures: A Review",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AqxL8FJ1GzNcC",
+        "previous": 114,
+        "current": 115,
+        "delta": 1
+      },
+      {
+        "id": "4DMP91E08xMC",
+        "title": "Crowdsourced Fact-Checking: Does it Actually Work?",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A4DMP91E08xMC",
+        "previous": 57,
+        "current": 58,
+        "delta": 1
+      },
+      {
+        "id": "ZeXyd9-uunAC",
+        "title": "Efficiency and Effectiveness of LLM-Based Summarization of Evidence in Crowdsourced Fact-Checking",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AZeXyd9-uunAC",
+        "previous": 11,
+        "current": 12,
+        "delta": 1
+      },
+      {
+        "id": "-f6ydRqryjwC",
+        "title": "Large Language Models for Combinatorial Optimization: A Systematic Review",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A-f6ydRqryjwC",
+        "previous": 88,
+        "current": 89,
+        "delta": 1
+      },
+      {
+        "id": "kNdYIx-mwKoC",
+        "title": "The Effects of Crowd Worker Biases in Fact-Checking Tasks",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AkNdYIx-mwKoC",
+        "previous": 63,
+        "current": 64,
+        "delta": 1
+      }
+    ],
+    "added": [],
+    "removed": []
+  },
+  {
     "from": "2026-12-13",
     "to": "2026-12-17",
     "source": "Google Scholar",

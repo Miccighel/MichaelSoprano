@@ -629,7 +629,7 @@ if File.file?(tags_index_path)
     '/tag/conversational-agents/' => 'Conversational Agents 3',
     '/tag/covid-19/' => 'COVID-19 3',
     '/tag/crowd_frame/' => 'Crowd_Frame 2',
-    '/tag/crowdsourcing/' => 'Crowdsourcing 24',
+    '/tag/crowdsourcing/' => 'Crowdsourcing 25',
     '/tag/dom-manipulation/' => 'DOM Manipulation 1',
     '/tag/hits/' => 'HITS 3',
     '/tag/network-analysis/' => 'Network Analysis 3',
@@ -895,7 +895,8 @@ if File.file?(sitemap_path)
     sitemap_source = File.read(sitemap_path)
     REXML::Document.new(sitemap_source)
     sitemap_urls = sitemap_source.scan(/<url>/).length
-    expected_sitemap_urls = 128 + source_tags.uniq.length + standalone_page_count + Dir.glob(File.join(SITE_ROOT, 'content', 'blog', '*', 'index.md')).length
+    expected_sitemap_urls = 90 + source_tags.uniq.length + standalone_page_count +
+                            %w[blog publications].sum { |section| Dir.glob(File.join(SITE_ROOT, 'content', section, '*', 'index.md')).length }
     errors << "sitemap.xml: contains #{sitemap_urls} URLs, expected #{expected_sitemap_urls}" unless sitemap_urls == expected_sitemap_urls
   rescue REXML::ParseException => e
     errors << "sitemap.xml: invalid XML (#{e.message})"
