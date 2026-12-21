@@ -12,6 +12,7 @@ tags:
 - truthfulness assessment
 - hybrid systems
 date: '2026-12-18'
+publication_date: '2026-12-18'
 publication_types:
 - paper-conference
 abstract: >

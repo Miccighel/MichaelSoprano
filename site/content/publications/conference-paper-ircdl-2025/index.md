@@ -14,6 +14,7 @@ tags:
 - readersourcing
 categories: []
 date: '2025-03-09'
+publication_date: '2025-03-09'
 lastmod: 2025-03-09 15:30:30.000000000 +01:00
 featured: false
 draft: false

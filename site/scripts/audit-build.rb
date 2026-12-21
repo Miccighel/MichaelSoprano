@@ -395,6 +395,25 @@ SECTIONS.each do |section, config|
     data, body = load_page(source_path)
     title = normalized(data['title'])
     candidates = rendered_titles.select { |_path, rendered_title| rendered_title == title }.keys
+    if section == 'publications'
+      bib_path = File.join(File.dirname(source_path), 'cite.bib')
+      bib_date = File.file?(bib_path) && File.binread(bib_path)[/^\s*date\s*=\s*\{([^}]+)\}/i, 1]
+      publication_date = data['publication_date']
+      begin
+        valid_date = publication_date.is_a?(String) && publication_date.match?(/\A\d{4}(?:-\d{2}(?:-\d{2})?)?\z/) &&
+                     Date.iso8601((publication_date.split('-') + %w[01 01]).first(3).join('-'))
+      rescue ArgumentError
+        valid_date = false
+      end
+      unless valid_date && bib_date == publication_date
+        errors << "#{source_path.delete_prefix("#{SITE_ROOT}/")}: publication_date must be an ISO date matching cite.bib date"
+      else
+        rendered_date = candidates.any? do |candidate|
+          File.binread(candidate).match?(/Publication date<\/span>\s*<p>\s*<time\b[^>]*datetime=["']?#{Regexp.escape(publication_date)}["']?>/)
+        end
+        errors << "#{source_path.delete_prefix("#{SITE_ROOT}/")}: publication date is not rendered" unless rendered_date
+      end
+    end
     expected_dates = case section
                      when 'publications'
                        { 'datePublished' => normalized(data.fetch('date'))[0, 10] }

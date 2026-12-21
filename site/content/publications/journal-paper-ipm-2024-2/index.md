@@ -18,6 +18,7 @@ tags:
 - truthfulness assessment
 categories: []
 date: '2024-05-31'
+publication_date: '2024-05-31'
 lastmod: 2024-05-31 15:00:00.000000000 +01:00
 featured: false
 draft: false
