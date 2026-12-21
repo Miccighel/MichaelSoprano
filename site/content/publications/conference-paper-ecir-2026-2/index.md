@@ -15,6 +15,7 @@ tags:
 - large language models
 categories: []
 date: '2026-03-25'
+publication_date: '2026-03-25'
 lastmod: 2026-03-25 04:00:00.000000000 +01:00
 featured: false
 draft: false

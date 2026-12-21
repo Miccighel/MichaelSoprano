@@ -17,6 +17,7 @@ tags:
 - topic sets
 categories: []
 date: '2018-09-01'
+publication_date: '2018-09-29'
 lastmod: 2021-03-15 15:36:39.000000000 +01:00
 featured: false
 draft: false

@@ -14,6 +14,7 @@ tags:
 - network analysis
 categories: []
 date: '2019-09-16'
+publication_date: '2019-09-14'
 lastmod: 2021-03-15 15:36:36.000000000 +01:00
 featured: false
 draft: false

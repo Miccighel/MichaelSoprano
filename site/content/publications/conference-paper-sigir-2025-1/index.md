@@ -15,6 +15,7 @@ tags:
 - magnitude estimation
 categories: []
 date: '2025-07-13'
+publication_date: '2025-07-13'
 lastmod: 2025-07-13 07:00:00.000000000 +01:00
 featured: false
 draft: false

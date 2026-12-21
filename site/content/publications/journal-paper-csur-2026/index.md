@@ -13,6 +13,7 @@ tags:
 - combinatorial optimization
 categories: []
 date: '2026-04-21'
+publication_date: '2026-04-21'
 featured: false
 draft: false
 image:

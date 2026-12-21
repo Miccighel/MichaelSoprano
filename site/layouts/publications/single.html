@@ -47,6 +47,12 @@
           <div>{{ . | markdownify }}</div>
         </div>
       {{ end }}{{ end }}
+      {{ with .Params.publication_date }}
+        <div class="publication-fact">
+          <span>Publication date</span>
+          <p><time datetime="{{ . }}">{{ if eq (len .) 10 }}{{ time.Format "2 January 2006" . }}{{ else if eq (len .) 7 }}{{ time.Format "January 2006" (printf "%s-01" .) }}{{ else }}{{ . }}{{ end }}</time></p>
+        </div>
+      {{ end }}
       {{ with .Params.identifiers }}{{ with .doi }}
         <div class="publication-fact">
           <span>DOI</span>

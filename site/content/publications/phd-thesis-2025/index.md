@@ -10,6 +10,7 @@ tags:
 - automated fact-checking
 categories: []
 date: '2025-06-10'
+publication_date: '2025-06-10'
 lastmod: 2025-06-11 10:00:00.000000000 +01:00
 featured: false
 draft: false

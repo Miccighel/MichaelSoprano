@@ -13,6 +13,7 @@ tags:
 - test collections
 categories: []
 date: '2018-06-27'
+publication_date: '2018-06-27'
 lastmod: 2021-03-15 15:36:38.000000000 +01:00
 featured: false
 draft: false

@@ -14,6 +14,7 @@ tags:
 - deepfake detection
 categories: []
 date: '2026-05-06'
+publication_date: '2026-05-06'
 lastmod: 2026-05-06 04:00:00.000000000 +02:00
 featured: false
 draft: false

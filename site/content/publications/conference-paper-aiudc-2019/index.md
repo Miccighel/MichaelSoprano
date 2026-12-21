@@ -11,6 +11,7 @@ tags:
 - crowdsourcing
 categories: []
 date: '2019-01-23'
+publication_date: '2019-01'
 lastmod: 2021-03-15 15:36:38.000000000 +01:00
 featured: false
 draft: false
