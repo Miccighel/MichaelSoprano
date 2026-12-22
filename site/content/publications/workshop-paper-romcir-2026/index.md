@@ -1,5 +1,7 @@
 ---
 title: 'Beyond Seeing Is Believing: On Crowdsourced Detection of Audiovisual Deepfakes'
+aliases:
+- /publication/preprint-romcir-2026/
 subtitle: ''
 summary: ''
 authors:

@@ -17,6 +17,7 @@ tags:
 - large language models
 categories: []
 date: '2024-12-31'
+issue_date: '2024-12'
 publication_date: '2025-03-06'
 lastmod: 2024-12-31 16:00:00.000000000 +01:00
 featured: false
