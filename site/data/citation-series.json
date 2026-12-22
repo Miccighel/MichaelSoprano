@@ -240,6 +240,12 @@
           "citations": 808,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 830,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
         }
       ]
     },
@@ -468,6 +474,12 @@
           "citations": 398,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 399,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
         }
       ]
     },
@@ -651,6 +663,12 @@
         },
         {
           "date": "2026-12-20",
+          "citations": 290,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-22",
           "citations": 290,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
@@ -882,89 +900,167 @@
           "citations": 226,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 226,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
         }
       ]
     }
   ],
   "recent_changes": {
     "from": "2026-11-20",
-    "to": "2026-12-20",
+    "to": "2026-12-22",
     "source": "Google Scholar",
     "source_url": "https://scholar.google.com/citations?user=ocK0qRUAAAAJ",
     "previous_total": 770,
-    "current_total": 808,
-    "delta": 38,
+    "current_total": 830,
+    "delta": 60,
     "changes": [
       {
         "id": "-f6ydRqryjwC",
         "title": "Large Language Models for Combinatorial Optimization: A Systematic Review",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A-f6ydRqryjwC",
         "previous": 72,
-        "current": 89,
-        "delta": 17
+        "current": 90,
+        "delta": 18
       },
       {
         "id": "qxL8FJ1GzNcC",
         "title": "Cognitive Biases in Fact-Checking and Their Countermeasures: A Review",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AqxL8FJ1GzNcC",
         "previous": 107,
-        "current": 115,
-        "delta": 8
+        "current": 116,
+        "delta": 9
       },
       {
         "id": "4DMP91E08xMC",
         "title": "Crowdsourced Fact-Checking: Does it Actually Work?",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A4DMP91E08xMC",
         "previous": 54,
-        "current": 58,
-        "delta": 4
+        "current": 59,
+        "delta": 5
       },
       {
         "id": "kNdYIx-mwKoC",
         "title": "The Effects of Crowd Worker Biases in Fact-Checking Tasks",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AkNdYIx-mwKoC",
         "previous": 62,
-        "current": 64,
-        "delta": 2
+        "current": 65,
+        "delta": 3
       },
       {
         "id": "UeHWp8X0CEIC",
         "title": "Can The Crowd Identify Misinformation Objectively? The Effects of Judgment Scale and Assessor's Background",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AUeHWp8X0CEIC",
         "previous": 96,
-        "current": 97,
-        "delta": 1
+        "current": 98,
+        "delta": 2
       },
       {
         "id": "hqOjcs7Dif8C",
         "title": "Can The Crowd Judge Truthfulness? A Longitudinal Study on Recent Misinformation About COVID-19",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AhqOjcs7Dif8C",
         "previous": 44,
-        "current": 45,
-        "delta": 1
+        "current": 46,
+        "delta": 2
       },
       {
         "id": "3fE2CSJIrl8C",
         "title": "Crowd_Frame: A Simple and Complete Framework to Deploy Complex Crowdsourcing Tasks Off-the-shelf",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A3fE2CSJIrl8C",
         "previous": 16,
-        "current": 17,
-        "delta": 1
+        "current": 18,
+        "delta": 2
       },
       {
         "id": "ZeXyd9-uunAC",
         "title": "Efficiency and Effectiveness of LLM-Based Summarization of Evidence in Crowdsourced Fact-Checking",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AZeXyd9-uunAC",
         "previous": 11,
-        "current": 12,
-        "delta": 1
+        "current": 13,
+        "delta": 2
       },
       {
         "id": "_kc_bZDykSQC",
         "title": "How Many Crowd Workers Do I Need? On Statistical Power When Crowdsourcing Relevance Judgments",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A_kc_bZDykSQC",
         "previous": 15,
-        "current": 16,
+        "current": 17,
+        "delta": 2
+      },
+      {
+        "id": "KlAtU1dfN6UC",
+        "title": "A Neural Model to Jointly Predict and Explain Truthfulness of Statements",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AKlAtU1dfN6UC",
+        "previous": 21,
+        "current": 22,
+        "delta": 1
+      },
+      {
+        "id": "HDshCWvjkbEC",
+        "title": "AIDME: A Scalable, Interpretable Framework for AI-Aided Scoping Reviews",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AHDshCWvjkbEC",
+        "previous": 1,
+        "current": 2,
+        "delta": 1
+      },
+      {
+        "id": "hC7cP41nSMkC",
+        "title": "Agent-Based Healthcare Chatbots for Regional System Services: A Case Study in the Friuli-Venezia Giulia Region",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AhC7cP41nSMkC",
+        "previous": 0,
+        "current": 1,
+        "delta": 1
+      },
+      {
+        "id": "e5wmG9Sq2KIC",
+        "title": "Analyzing AI Evaluation Benchmarks Through Information Retrieval and Network Science",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3Ae5wmG9Sq2KIC",
+        "previous": 0,
+        "current": 1,
+        "delta": 1
+      },
+      {
+        "id": "9ZlFYXVOiuMC",
+        "title": "Crowdsourcing Statement Classification to Enhance Information Quality Prediction",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A9ZlFYXVOiuMC",
+        "previous": 0,
+        "current": 1,
+        "delta": 1
+      },
+      {
+        "id": "YOwf2qJgpHMC",
+        "title": "E-BART: Jointly Predicting and Explaining Truthfulness",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AYOwf2qJgpHMC",
+        "previous": 14,
+        "current": 15,
+        "delta": 1
+      },
+      {
+        "id": "QIV2ME_5wuYC",
+        "title": "Enhancing Fact-Checking: From Crowdsourced Validation to Integration with Large Language Models",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AQIV2ME_5wuYC",
+        "previous": 2,
+        "current": 3,
+        "delta": 1
+      },
+      {
+        "id": "4TOpqqG69KYC",
+        "title": "Fact-Checking at Scale with Crowdsourcing: Experiments and Lessons Learned",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A4TOpqqG69KYC",
+        "previous": 4,
+        "current": 5,
+        "delta": 1
+      },
+      {
+        "id": "R3hNpaxXUhUC",
+        "title": "Large Language Models as Assessors: On the Impact of Relevance Scales",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AR3hNpaxXUhUC",
+        "previous": 1,
+        "current": 2,
         "delta": 1
       },
       {
@@ -976,6 +1072,38 @@
         "delta": 1
       },
       {
+        "id": "hFOr9nPyWt4C",
+        "title": "PILs of Knowledge: A Synthetic Benchmark for Evaluating Question Answering Systems in Healthcare",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AhFOr9nPyWt4C",
+        "previous": 3,
+        "current": 4,
+        "delta": 1
+      },
+      {
+        "id": "Y0pCki6q_DkC",
+        "title": "The COVID-19 Infodemic: Can the Crowd Judge Recent Misinformation Objectively?",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AY0pCki6q_DkC",
+        "previous": 69,
+        "current": 70,
+        "delta": 1
+      },
+      {
+        "id": "mB3voiENLucC",
+        "title": "The Magnitude of Truth: On Using Magnitude Estimation for Truthfulness Assessment",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AmB3voiENLucC",
+        "previous": 1,
+        "current": 2,
+        "delta": 1
+      },
+      {
+        "id": "0EnyYjriUFMC",
+        "title": "The Many Dimensions of Truthfulness: Crowdsourcing Misinformation Assessments on a Multidimensional Scale",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A0EnyYjriUFMC",
+        "previous": 101,
+        "current": 102,
+        "delta": 1
+      },
+      {
         "id": "M3ejUd6NZC8C",
         "title": "Towards a Conversational-Based Agent for Health Services",
         "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AM3ejUd6NZC8C",
@@ -984,7 +1112,14 @@
         "delta": 1
       }
     ],
-    "added": [],
+    "added": [
+      {
+        "id": "4JMBOYKVnBMC",
+        "title": "Crowdsourced Fact-Checking for Misinformation: A Journey Through Nine Years of Research (2018–2026)",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A4JMBOYKVnBMC",
+        "current": 0
+      }
+    ],
     "removed": []
   },
   "papers": [
@@ -1108,6 +1243,10 @@
         {
           "date": "2026-12-20",
           "citations": 21
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 22
         }
       ],
       "annual": {
@@ -1259,6 +1398,10 @@
         {
           "date": "2026-12-20",
           "citations": 0
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 1
         }
       ],
       "annual": {
@@ -1389,6 +1532,10 @@
         {
           "date": "2026-12-20",
           "citations": 1
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 2
         }
       ],
       "annual": {
@@ -1524,6 +1671,10 @@
         {
           "date": "2026-12-20",
           "citations": 0
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 1
         }
       ],
       "annual": {
@@ -1653,6 +1804,10 @@
         },
         {
           "date": "2026-12-20",
+          "citations": 14
+        },
+        {
+          "date": "2026-12-22",
           "citations": 14
         }
       ],
@@ -1809,6 +1964,10 @@
         {
           "date": "2026-12-20",
           "citations": 1
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 1
         }
       ],
       "annual": {
@@ -1943,6 +2102,10 @@
         },
         {
           "date": "2026-12-20",
+          "citations": 3
+        },
+        {
+          "date": "2026-12-22",
           "citations": 3
         }
       ],
@@ -2103,6 +2266,10 @@
         {
           "date": "2026-12-20",
           "citations": 97
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 98
         }
       ],
       "annual": {
@@ -2262,6 +2429,10 @@
         {
           "date": "2026-12-20",
           "citations": 45
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 46
         }
       ],
       "annual": {
@@ -2413,6 +2584,10 @@
         {
           "date": "2026-12-20",
           "citations": 115
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 116
         }
       ],
       "annual": {
@@ -2560,6 +2735,10 @@
         {
           "date": "2026-12-20",
           "citations": 17
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 18
         }
       ],
       "annual": {
@@ -2590,6 +2769,18 @@
       },
       "title": "Crowd_Frame: A Simple and Complete Framework to Deploy Complex Crowdsourcing Tasks Off-the-shelf",
       "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A3fE2CSJIrl8C"
+    },
+    {
+      "id": "4JMBOYKVnBMC",
+      "snapshots": [
+        {
+          "date": "2026-12-22",
+          "citations": 0
+        }
+      ],
+      "annual": null,
+      "title": "Crowdsourced Fact-Checking for Misinformation: A Journey Through Nine Years of Research (2018–2026)",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A4JMBOYKVnBMC"
     },
     {
       "id": "4DMP91E08xMC",
@@ -2711,6 +2902,10 @@
         {
           "date": "2026-12-20",
           "citations": 58
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 59
         }
       ],
       "annual": {
@@ -2854,6 +3049,10 @@
         {
           "date": "2026-12-20",
           "citations": 1
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 1
         }
       ],
       "annual": {
@@ -2988,6 +3187,10 @@
         },
         {
           "date": "2026-12-20",
+          "citations": 5
+        },
+        {
+          "date": "2026-12-22",
           "citations": 5
         }
       ],
@@ -3148,6 +3351,10 @@
         {
           "date": "2026-12-20",
           "citations": 0
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 1
         }
       ],
       "annual": {
@@ -3278,6 +3485,10 @@
         {
           "date": "2026-12-20",
           "citations": 14
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 15
         }
       ],
       "annual": {
@@ -3424,6 +3635,10 @@
         },
         {
           "date": "2026-12-20",
+          "citations": 5
+        },
+        {
+          "date": "2026-12-22",
           "citations": 5
         }
       ],
@@ -3584,6 +3799,10 @@
         {
           "date": "2026-12-20",
           "citations": 12
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 13
         }
       ],
       "annual": {
@@ -3727,6 +3946,10 @@
         {
           "date": "2026-12-20",
           "citations": 2
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 3
         }
       ],
       "annual": {
@@ -3861,6 +4084,10 @@
         },
         {
           "date": "2026-12-20",
+          "citations": 1
+        },
+        {
+          "date": "2026-12-22",
           "citations": 1
         }
       ],
@@ -3997,6 +4224,10 @@
         {
           "date": "2026-12-20",
           "citations": 4
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 5
         }
       ],
       "annual": {
@@ -4135,6 +4366,10 @@
         },
         {
           "date": "2026-12-20",
+          "citations": 3
+        },
+        {
+          "date": "2026-12-22",
           "citations": 3
         }
       ],
@@ -4299,6 +4534,10 @@
         {
           "date": "2026-12-20",
           "citations": 16
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 17
         }
       ],
       "annual": {
@@ -4446,6 +4685,10 @@
         {
           "date": "2026-12-20",
           "citations": 0
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 0
         }
       ],
       "annual": {
@@ -4576,6 +4819,10 @@
         {
           "date": "2026-12-20",
           "citations": 1
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 2
         }
       ],
       "annual": {
@@ -4711,6 +4958,10 @@
         {
           "date": "2026-12-20",
           "citations": 89
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 90
         }
       ],
       "annual": {
@@ -4849,6 +5100,10 @@
         },
         {
           "date": "2026-12-20",
+          "citations": 11
+        },
+        {
+          "date": "2026-12-22",
           "citations": 11
         }
       ],
@@ -4993,6 +5248,10 @@
         {
           "date": "2026-12-20",
           "citations": 3
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 4
         }
       ],
       "annual": {
@@ -5128,6 +5387,10 @@
         {
           "date": "2026-12-20",
           "citations": 0
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 0
         }
       ],
       "annual": {
@@ -5257,6 +5520,10 @@
         },
         {
           "date": "2026-12-20",
+          "citations": 2
+        },
+        {
+          "date": "2026-12-22",
           "citations": 2
         }
       ],
@@ -5392,6 +5659,10 @@
         },
         {
           "date": "2026-12-20",
+          "citations": 8
+        },
+        {
+          "date": "2026-12-22",
           "citations": 8
         }
       ],
@@ -5552,6 +5823,10 @@
         {
           "date": "2026-12-20",
           "citations": 0
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 0
         }
       ],
       "annual": {
@@ -5682,6 +5957,10 @@
         {
           "date": "2026-12-20",
           "citations": 69
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 70
         }
       ],
       "annual": {
@@ -5841,6 +6120,10 @@
         {
           "date": "2026-12-20",
           "citations": 64
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 65
         }
       ],
       "annual": {
@@ -5992,6 +6275,10 @@
         {
           "date": "2026-12-20",
           "citations": 1
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 2
         }
       ],
       "annual": {
@@ -6127,6 +6414,10 @@
         {
           "date": "2026-12-20",
           "citations": 101
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 102
         }
       ],
       "annual": {
@@ -6282,6 +6573,10 @@
         {
           "date": "2026-12-20",
           "citations": 6
+        },
+        {
+          "date": "2026-12-22",
+          "citations": 6
         }
       ],
       "annual": {
@@ -6424,6 +6719,10 @@
         },
         {
           "date": "2026-12-20",
+          "citations": 18
+        },
+        {
+          "date": "2026-12-22",
           "citations": 18
         }
       ],
