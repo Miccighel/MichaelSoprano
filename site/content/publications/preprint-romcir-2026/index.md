@@ -13,9 +13,8 @@ tags:
 - audiovisual deepfakes
 - deepfake detection
 categories: []
-date: '2026-05-06'
-publication_date: '2026-05-06'
-lastmod: 2026-05-06 04:00:00.000000000 +02:00
+date: '2026-12-01'
+publication_date: '2026-12'
 featured: false
 draft: false
 image:
@@ -23,7 +22,6 @@ image:
   focal_point: ''
   preview_only: false
 projects: []
-publishDate: '2026-05-06T04:00:00+02:00'
 publication_types:
 - paper-conference
 abstract: Deepfakes are increasingly realistic and easy to produce, raising concerns
@@ -44,13 +42,15 @@ abstract: Deepfakes are increasingly realistic and easy to produce, raising conc
   signal for audiovisual authenticity, while reliable modality attribution remains
   an open challenge.
 publication:
-  name: "*6th Workshop on Reducing Online Misinformation through Credible Information
-    Retrieval (ROMCIR 2026), held in conjunction with ECIR 2026.*"
+  name: "*Proceedings of the 6th Workshop on Reducing Online Misinformation through Credible Information
+    Retrieval (ROMCIR 2026), co-located with ECIR 2026.* BCS Learning & Development, pp. 41–57."
 identifiers:
-  doi: 10.48550/arXiv.2605.04797
+  doi: 10.14236/ewic/ROMCIR2026.7
 links:
 - type: materials
   url: https://doi.org/10.17605/OSF.IO/9RJ28
 - type: pdf
-  url: https://arxiv.org/pdf/2605.04797
+  url: https://www.scienceopen.com/document_file/22230348-1cb0-4a61-bbbb-b719b9ec6a96/ScienceOpen/7-soprano-ROMCIR26.pdf
+- type: preprint
+  url: https://arxiv.org/abs/2605.04797
 ---
