@@ -480,6 +480,12 @@
           "citations": 399,
           "kind": "verified",
           "provenance": "data/bibliometrics.json"
+        },
+        {
+          "date": "2026-12-23",
+          "citations": 400,
+          "kind": "verified",
+          "provenance": "data/bibliometrics.json"
         }
       ]
     },
