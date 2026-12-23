@@ -1,7 +1,7 @@
 {
-  "checked_on": "2026-12-22",
-  "last_updated": "December 22, 2026",
-  "last_updated_it": "22 dicembre 2026",
+  "checked_on": "2026-12-23",
+  "last_updated": "December 23, 2026",
+  "last_updated_it": "23 dicembre 2026",
   "indicators": [
     {"key": "publications", "label": "Publications"},
     {"key": "citations", "label": "Citations"},
@@ -10,7 +10,7 @@
   ],
   "sources": [
     {"name": "Google Scholar", "checked_on": "2026-12-22", "url": "https://scholar.google.com/citations?user=ocK0qRUAAAAJ", "values": {"publications": 39, "citations": 830, "h_index": 14, "i10_index": 16}},
-    {"name": "Scopus", "checked_on": "2026-12-22", "url": "https://www.scopus.com/authid/detail.uri?authorId=57203392311", "values": {"publications": 31, "citations": 399, "h_index": 10, "i10_index": "--"}},
+    {"name": "Scopus", "checked_on": "2026-12-23", "url": "https://www.scopus.com/authid/detail.uri?authorId=57203392311", "values": {"publications": 31, "citations": 400, "h_index": 10, "i10_index": "--"}},
     {"name": "Web of Science", "checked_on": "2026-12-22", "cv_name": "Web of Science (Core Collection)", "url": "https://www.webofscience.com/wos/author/record/JDD-6660-2023", "values": {"publications": 23, "citations": 290, "h_index": 9, "i10_index": "--"}},
     {"name": "ACM Digital Library", "checked_on": "2026-12-22", "url": "https://dl.acm.org/profile/99659280921", "values": {"publications": 26, "citations": 226, "h_index": "--", "i10_index": "--"}}
   ]
