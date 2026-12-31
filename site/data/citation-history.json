@@ -1,5 +1,64 @@
 [
   {
+    "from": "2026-12-22",
+    "to": "2026-12-31",
+    "source": "Google Scholar",
+    "source_url": "https://scholar.google.com/citations?user=ocK0qRUAAAAJ",
+    "previous_total": 830,
+    "current_total": 840,
+    "delta": 10,
+    "changes": [
+      {
+        "id": "4DMP91E08xMC",
+        "title": "Crowdsourced Fact-Checking: Does it Actually Work?",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A4DMP91E08xMC",
+        "previous": 59,
+        "current": 63,
+        "delta": 4
+      },
+      {
+        "id": "-f6ydRqryjwC",
+        "title": "Large Language Models for Combinatorial Optimization: A Systematic Review",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3A-f6ydRqryjwC",
+        "previous": 90,
+        "current": 93,
+        "delta": 3
+      },
+      {
+        "id": "qxL8FJ1GzNcC",
+        "title": "Cognitive Biases in Fact-Checking and Their Countermeasures: A Review",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AqxL8FJ1GzNcC",
+        "previous": 116,
+        "current": 118,
+        "delta": 2
+      },
+      {
+        "id": "YOwf2qJgpHMC",
+        "title": "E-BART: Jointly Predicting and Explaining Truthfulness",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AYOwf2qJgpHMC",
+        "previous": 15,
+        "current": 16,
+        "delta": 1
+      }
+    ],
+    "added": [
+      {
+        "id": "j3f4tGmQtD8C",
+        "title": "In Crowd Veritas: Leveraging Human Intelligence To Fight Misinformation",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3Aj3f4tGmQtD8C",
+        "current": 0
+      }
+    ],
+    "removed": [
+      {
+        "id": "aqlVkmm33-oC",
+        "title": "In Crowd Veritas: Leveraging Human Intelligence To Fight Misinformation",
+        "url": "https://scholar.google.com/citations?view_op=view_citation&user=ocK0qRUAAAAJ&citation_for_view=ocK0qRUAAAAJ%3AaqlVkmm33-oC",
+        "previous": 0
+      }
+    ]
+  },
+  {
     "from": "2026-12-20",
     "to": "2026-12-22",
     "source": "Google Scholar",
